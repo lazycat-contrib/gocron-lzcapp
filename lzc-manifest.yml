@@ -7,8 +7,8 @@ application:
       backend: http://gocron.cloud.lazycat.app.gocron.lzcapp:8156/
 services:
   gocron:
-    # upstream: ghcr.io/flohoss/gocron:v0.15.3
-    image: registry.lazycat.cloud/czyt/flohoss/gocron:f0babcde2e93b1db
+    # upstream: ghcr.io/flohoss/gocron:v0.15.4
+    image: registry.lazycat.cloud/czyt/flohoss/gocron:423bd8c06e6062b3
     environment:
       - TZ=Asia/Shanghai
     binds:
